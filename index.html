@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Финансовая грамотность для 7 класса</title>
+  <style>
+    :root {
+      --bg: #f0f4f8;
+      --card: #ffffff;
+      --primary: #1a2b5c;
+      --accent: #f26522;
+      --tag-bg: #e0e7ff;
+      --tag-text: #1e3a8a;
+      --text: #1f2937;
+      --muted: #4b5563;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #1a2b5c 0%, #2a438c 100%);
+      color: #fff;
+      padding: 44px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 12px;
+      font-size: clamp(24px, 4vw, 34px);
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 640px;
+      font-size: 16px;
+      opacity: 0.92;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
+    nav a {
+      background: rgba(255, 255, 255, 0.15);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: var(--accent); }
+    .section-title {
+      max-width: 1040px;
+      margin: 36px auto 16px;
+      padding: 0 16px;
+      font-size: 22px;
+      color: var(--primary);
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 24px;
+    }
+    .video-card {
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s;
+    }
+    .video-card:hover { transform: translateY(-3px); }
+    .video-wrapper {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      background: #111827;
+    }
+    .video-wrapper iframe {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      border: 0;
+    }
+    .video-info {
+      padding: 18px;
+      flex-grow: 1;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--tag-bg);
+      color: var(--tag-text);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 12px;
+      margin-bottom: 8px;
+    }
+    .video-info h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+      color: var(--primary);
+    }
+    .video-info p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      font-size: 13px;
+      color: var(--muted);
+      border-top: 1px solid #dce3ec;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Умные деньги: гид для 7 класса</h1>
+    <p>Короткие видеоуроки о том, как планировать карманные расходы, понимать финансовые термины и защищать свои средства</p>
+    <nav>
+      <a href="#planning">Планирование и бюджет</a>
+      <a href="#terms">Термины и факты</a>
+    </nav>
+  </header>
+
+  <h2 id="planning" class="section-title">Часть 1. Планирование расходов и личный бюджет</h2>
+  <main class="container">
+    
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240802" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Планирование</span>
+        <h3>1. Как превратить мечту в цель с помощью финансового плана</h3>
+        <p>Разбираем, как посчитать стоимость большой покупки и спланировать её без лишних трат.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240797" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Бюджет</span>
+        <h3>2. Как устроен семейный и личный бюджет</h3>
+        <p>Из чего складываются общие расходы семьи и как вести учёт своих карманных денег.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240766" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Привычки</span>
+        <h3>3. Что такое «эффект латте» и куда исчезают мелочи</h3>
+        <p>Почему ежедневные мелкие покупки (снеки, напитки, подписки) незаметно съедают весь бюджет.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240745" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Осознанность</span>
+        <h3>4. Нужное или импульсивное: как не купить лишнего</h3>
+        <p>Простые правила перед покупкой, которые помогают отличить реальную потребность от рекламы.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240708" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Запас</span>
+        <h3>5. Зачем нужна финансовая подушка безопасности</h3>
+        <p>Почему важно откладывать часть подаренных или карманных денег на непредвиденные случаи.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <h2 id="terms" class="section-title">Часть 2. Важные финансовые термины и факты</h2>
+  <main class="container">
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240634" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Термин</span>
+        <h3>6. Что такое инфляция простыми словами</h3>
+        <p>Почему цены со временем растут и как меняется покупательная способность одной и той же суммы.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240595" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Термин</span>
+        <h3>7. Как работают банки и откуда берутся безналичные деньги</h3>
+        <p>Базовая информация о том, как устроена банковская карта и платежи по QR-коду.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240572" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Термин</span>
+        <h3>8. Что такое кэшбэк и программы лояльности</h3>
+        <p>Как магазины и банки возвращают часть потраченных денег и на что обращать внимание в правилах.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240495" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Безопасность</span>
+        <h3>9. Как защитить свои данные и деньги в интернете</h3>
+        <p>Главные правила цифровой гигиены: пароли, фишинговые ссылки и безопасность при оплате в играх.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="video-wrapper"><iframe data-vid="456240457" allow="autoplay; encrypted-media; fullscreen; picture-in-picture;" allowfullscreen></iframe></div>
+      <div class="video-info">
+        <span class="badge">Факты</span>
+        <h3>10. История денег: от ракушек до цифрового рубля</h3>
+        <p>Увлекательные факты о том, как менялись деньги и какими расчётами мы пользуемся сегодня.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer>
+    Образовательный проект по финансовой грамотности для учащихся 7 класса
+  </footer>
+
+  <script>
+    document.querySelectorAll('iframe[data-vid]').forEach(function(frame) {
+      var id = frame.getAttribute('data-vid');
+      frame.src = 'https://vkvideo.ru' + id + '&hd=2';
+    });
+  </script>
+
+</body>
+</html>
